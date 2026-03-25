@@ -1,0 +1,323 @@
+{
+  "skills": [
+    "python"
+  ],
+  "jobs": [
+    {
+      "url": "https://www.hirist.tech/j/meesho-senior-data-scientist-1623321?ref=kp_br_prm&jobPos=1",
+      "title": "Senior Data Scientist",
+      "company": "Meesho",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/tiger-analytics-senior-lead-architect-nlp-and-generative-ai-solutions-1623330?ref=kp_br_prm&jobPos=2",
+      "title": "Senior Lead/Architect - NLP & Generative AI Solutions",
+      "company": "Tiger Analytics",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/infosys-spark-developer-1623387?ref=kp_br_prm&jobPos=3",
+      "title": "Spark Developer",
+      "company": "Infosys",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/infosys-automation-tester-selenium-1623404?ref=kp_br_prm&jobPos=4",
+      "title": "Automation Tester - Selenium",
+      "company": "Infosys",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/infosys-full-stack-developer-1623405?ref=kp_br_prm&jobPos=5",
+      "title": "Full Stack Developer",
+      "company": "Infosys",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/visa-senior-manager-1623024?ref=kp_br_prm&jobPos=6",
+      "title": "Senior Manager",
+      "company": "Visa",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/carrier-technologies-data-engineer-google-cloud-platform-1623085?ref=kp_br_prm&jobPos=7",
+      "title": "Data Engineer - Google Cloud Platform",
+      "company": "Carrier Technologies",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/carrier-technologies-senior-data-engineer-google-cloud-platform-1623086?ref=kp_br_prm&jobPos=8",
+      "title": "Senior Data Engineer - Google Cloud Platform",
+      "company": "Carrier Technologies",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/blackline-senior-software-engineer-python-golang-1623087?ref=kp_br_prm&jobPos=9",
+      "title": "Senior Software Engineer - Python/Golang",
+      "company": "BlackLine",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/carrier-technologies-junior-data-scientist-artificial-intelligence-1623096?ref=kp_br_prm&jobPos=10",
+      "title": "Junior Data Scientist - Artificial Intelligence",
+      "company": "Carrier Technologies",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/tiger-analytics-senior-nlp-practitioner-1623238?ref=kp_br_prm&jobPos=11",
+      "title": "Senior NLP Practitioner",
+      "company": "Tiger Analytics",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/ai-specialist-1622588?ref=kp_br_prm&jobPos=12",
+      "title": "AI Specialist",
+      "company": "N/A",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/senior-qa-automation-engineer-playwright-testing-1622602?ref=kp_br_prm&jobPos=13",
+      "title": "Playwright Testing",
+      "company": "Senior QA Automation Engineer",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/carrier-technologies-senior-data-scientist-1622686?ref=kp_br_prm&jobPos=14",
+      "title": "Senior Data Scientist",
+      "company": "Carrier Technologies",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/dell-technologies-software-principal-engineer-devops-and-labops-1622826?ref=kp_br_prm&jobPos=15",
+      "title": "Software Principal Engineer - DevOps & LabOps",
+      "company": "Dell Technologies",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/dell-technologies-software-principal-engineer-datapath-1622857?ref=kp_br_prm&jobPos=1",
+      "title": "Software Principal Engineer - Datapath",
+      "company": "Dell Technologies",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/infosys-generative-ai-engineer-1622384?ref=kp_br_prm&jobPos=2",
+      "title": "Generative AI Engineer",
+      "company": "Infosys",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/intuitiveai-aws-cloud-security-engineer-1622071?ref=kp_br_prm&jobPos=3",
+      "title": "AWS Cloud Security Engineer",
+      "company": "Intuitive.ai",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/protiviti-ai-program-management-officer-1622122?ref=kp_br_prm&jobPos=4",
+      "title": "AI Program Management Officer",
+      "company": "Protiviti",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/einfochips-lead-data-engineer-1622252?ref=kp_br_prm&jobPos=5",
+      "title": "Lead Data Engineer",
+      "company": "eInfochips",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/trendlyne-software-engineer-python-django-1622327?ref=kp_br_prm&jobPos=6",
+      "title": "Software Engineer - Python/Django",
+      "company": "Trendlyne",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/ibm-data-scientist-artificial-intelligence-1621913?ref=kp_br_prm&jobPos=7",
+      "title": "Data Scientist - Artificial Intelligence",
+      "company": "IBM",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/trendlyne-senior-backend-engineer-python-django-1621947?ref=kp_br_prm&jobPos=8",
+      "title": "Senior Backend Engineer - Python/Django",
+      "company": "Trendlyne",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/optum-software-engineering-lead-1621400?ref=kp_br_prm&jobPos=9",
+      "title": "Software Engineering Lead",
+      "company": "Optum",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/pattern-senior-software-engineer-1621403?ref=kp_br_prm&jobPos=10",
+      "title": "Senior Software Engineer",
+      "company": "Pattern",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/pattern-staff-data-engineer-1621564?ref=kp_br_prm&jobPos=11",
+      "title": "Staff Data Engineer",
+      "company": "Pattern",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/pattern-senior-data-engineer-sql-python-1621566?ref=kp_br_prm&jobPos=12",
+      "title": "Senior Data Engineer - SQL/Python",
+      "company": "Pattern",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/pattern-ai-engineer-ii-machine-learning-solutions-1621569?ref=kp_br_prm&jobPos=13",
+      "title": "AI Engineer II - Machine Learning Solutions",
+      "company": "Pattern",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/iq-eq-senior-analytics-engineer-1621205?ref=kp_br_prm&jobPos=14",
+      "title": "Senior Analytics Engineer",
+      "company": "IQ-EQ",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/iq-eq-technology-lead-ai-solutions-1621213?ref=kp_br_prm&jobPos=15",
+      "title": "Technology Lead - AI Solutions",
+      "company": "IQ-EQ",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/pattern-software-engineer-ii-backend-technologies-1621354?ref=kp_br_prm&jobPos=1",
+      "title": "Software Engineer II - Backend Technologies",
+      "company": "Pattern",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/qentelli-aws-developer-1620884?ref=kp_br_prm&jobPos=2",
+      "title": "AWS Developer",
+      "company": "Qentelli",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/qentelli-mobile-automation-engineer-selenium-appium-1620885?ref=kp_br_prm&jobPos=3",
+      "title": "Mobile Automation Engineer - Selenium/Appium",
+      "company": "Qentelli",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/exponentiaai-technical-lead-data-engineering-1620913?ref=kp_br_prm&jobPos=4",
+      "title": "Technical Lead - Data Engineering",
+      "company": "Exponentia.ai",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/dell-senior-software-quality-engineer-automation-testing-1620636?ref=kp_br_prm&jobPos=5",
+      "title": "Senior Software Quality Engineer - Automation Testing",
+      "company": "Dell",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/pepagora-vp-technology-head-of-engineering-1620369?ref=kp_br_prm&jobPos=6",
+      "title": "VP Technology/Head of Engineering",
+      "company": "Pepagora",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/emids-technologies-ai-engineering-lead-architect-1620566?ref=kp_br_prm&jobPos=7",
+      "title": "AI Engineering Lead/Architect",
+      "company": "Emids Technologies",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/appsforbharat-python-developer-backend-technologies-1620032?ref=kp_br_prm&jobPos=8",
+      "title": "Python Developer - Backend Technologies",
+      "company": "AppsForBharat",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/healthifyme-senior-backend-developer-python-1619592?ref=kp_br_prm&jobPos=9",
+      "title": "Senior Backend Developer - Python",
+      "company": "HealthifyMe",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/netweb-software-technical-lead-1619143?ref=kp_br_prm&jobPos=10",
+      "title": "Technical Lead",
+      "company": "NetWeb Software",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/bp-business-solutions-data-engineer-python-sql-1619189?ref=kp_br_prm&jobPos=11",
+      "title": "Data Engineer - Python/SQL",
+      "company": "BP Business Solutions",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/godigit-artificial-intelligence-consultant-1619204?ref=kp_br_prm&jobPos=12",
+      "title": "Artificial Intelligence Consultant",
+      "company": "GoDigit",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/tech-mahindra-python-developer-artificial-intelligence-machine-learning-1619271?ref=kp_br_prm&jobPos=13",
+      "title": "Python Developer - Artificial Intelligence/Machine Learning",
+      "company": "Tech Mahindra",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/nielseniq-senior-data-engineer-1619336?ref=kp_br_prm&jobPos=14",
+      "title": "Senior Data Engineer",
+      "company": "NielsenIQ",
+      "skill": "python",
+      "source": "hirist"
+    },
+    {
+      "url": "https://www.hirist.tech/j/data-engineer-google-cloud-platform-1619389?ref=kp_br_prm&jobPos=15",
+      "title": "Google Cloud Platform",
+      "company": "Data Engineer",
+      "skill": "python",
+      "source": "hirist"
+    }
+  ],
+  "salaries": null
+}

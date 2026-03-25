@@ -1,0 +1,1 @@
+python, javascript, react, node, django, docker, aws

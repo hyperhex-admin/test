@@ -1,0 +1,17 @@
+[project]
+name = "job-search"
+version = "0.1.0"
+description = "Find relevant jobs and salary data"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "PyPDF2>=3.0.0",
+    "playwright>=1.40.0",
+]
+
+[project.optional-dependencies]
+dev = []
+
+[tool.uv]
+dev-dependencies = []
